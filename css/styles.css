@@ -758,6 +758,30 @@ a:hover {
   margin-top: 1.75rem;
 }
 
+/* Nested group under a tier, e.g. hackathon sponsors under current sponsors */
+.sponsor-subtier {
+  margin-top: 3rem;
+  margin-left: 2.5rem;
+  padding-left: 1.75rem;
+  border-left: 2px solid var(--line);
+}
+
+.sponsor-subtier h3 {
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  margin: 0;
+}
+
+.sponsor-tier .sponsor-subtier .logo-row {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 700px) {
+  .sponsor-subtier {
+    margin-left: 0.75rem;
+    padding-left: 1rem;
+  }
+}
+
 /* ---------- Principles (about) ---------- */
 
 .principles {
